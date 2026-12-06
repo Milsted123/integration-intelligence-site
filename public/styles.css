@@ -44,7 +44,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .hero{padding:148px 0 92px;overflow:hidden}
 .hero.dk{background:radial-gradient(1100px 620px at 80% 18%,#1b2d4d 0%,var(--navy) 55%,var(--ink) 100%)}
 .hero{position:relative;isolation:isolate}
-.hero-bg{position:absolute;inset:0;z-index:-2;background:url(__HERO__) 70% 40%/cover no-repeat;filter:grayscale(1) contrast(1.1) brightness(1.15);opacity:.95}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:url(/img/hero-photo.jpg) 70% 40%/cover no-repeat;filter:grayscale(1) contrast(1.1) brightness(1.15);opacity:.95}
 .hero-tint{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,17,32,.96) 0%,rgba(10,17,32,.88) 32%,rgba(15,26,46,.45) 62%,rgba(15,26,46,.28) 100%),linear-gradient(180deg,rgba(10,17,32,.35) 0%,rgba(10,17,32,0) 30%,rgba(10,17,32,.85) 100%),radial-gradient(700px 420px at 85% 25%,rgba(224,169,79,.22),transparent 70%);mix-blend-mode:normal}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center}
 .hero h1{font-size:clamp(40px,5vw,66px);margin:22px 0 26px;color:var(--fg)}
@@ -386,6 +386,8 @@ footer a:hover{color:var(--amber)}
 @media (max-width:900px){.c2,.c3,.c4,.inv,.two,.qgrid,.art-card{grid-template-columns:1fr}.art-card>div{padding:0 22px 24px}.art-card img{height:180px}.phero{padding:124px 0 64px}.cta .wrap{display:block}.cta .btn{margin-top:22px}}
 
 html{scroll-padding-top:84px}
+.ph{max-width:300px}
+.wrap{max-width:1440px;padding:0 clamp(22px,4vw,64px)}
 .skip{position:absolute;left:-9999px;top:8px;background:#E0A94F;color:#0A1120;padding:10px 16px;border-radius:6px;font-weight:600;z-index:100}.skip:focus{left:12px}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #E0A94F;outline-offset:3px}
 .menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:6px;padding:9px 13px;font:600 14px var(--sans);cursor:pointer}
