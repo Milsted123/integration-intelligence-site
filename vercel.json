@@ -1,5 +1,61 @@
 {
   "buildCommand": "",
   "outputDirectory": "public",
-  "framework": null
+  "framework": null,
+  "redirects": [
+    {
+      "source": "/testimonials.html",
+      "destination": "/reviews.html",
+      "permanent": true
+    },
+    {
+      "source": "/perspectives",
+      "destination": "/insights.html",
+      "permanent": true
+    },
+    {
+      "source": "/perspectives/",
+      "destination": "/insights.html",
+      "permanent": true
+    },
+    {
+      "source": "/perspectives/working-with-ai.html",
+      "destination": "/insights/working-with-ai.html",
+      "permanent": true
+    },
+    {
+      "source": "/engagement.html",
+      "destination": "/how-it-works.html",
+      "permanent": true
+    },
+    {
+      "source": "/v6.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
 }
